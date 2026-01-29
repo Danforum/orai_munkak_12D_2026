@@ -1,0 +1,1 @@
+# orai_munkak_12D_2026
